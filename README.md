@@ -12,6 +12,9 @@ NOTE: This implementation is far from optimized, as it is intended as a proof of
 
 [![Short project demo](https://img.youtube.com/vi/BP-eFHD12Ig/hqdefault.jpg)](https://www.youtube.com/watch?v=BP-eFHD12Ig)
 
+[![On the back of Angels - Dream Theater intro cover](https://img.youtube.com/vi/-o2rC6Vnr4Y/hqdefault.jpg)](https://www.youtube.com/watch?v=-o2rC6Vnr4Y)
+
+
 ## Hardware
 
 - Terasic DE1-SoC (Cyclone V 5CSEMA5F31C6)
